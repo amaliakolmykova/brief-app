@@ -66,5 +66,5 @@ export async function updateBrief(formData: FormData) {
 
   // Оновлюємо кеш сторінки, щоб побачити зміни
   revalidatePath(`/admin/dashboard/${id}`);
-  return { success: true };
+  return;
 }

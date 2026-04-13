@@ -11,7 +11,7 @@ export async function submitBrief(formData: FormData) {
 
   // Перевірка на обов'язкові поля (Серверна валідація)
   if (!contact_name || !email || !project_description || !key_features) {
-    return { error: "Будь ласка, заповніть усі обов'язкові поля (*)" };
+    redirect('/error?message=missing_fields');
   }
 
   const rawData = {
